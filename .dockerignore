@@ -1,0 +1,11 @@
+# Keep the Docker build context small: only the Dockerfile and build-libnode.ps1
+# are needed inside the image.
+.git
+.github
+examples
+artifacts
+*.zip
+SHA256SUMS.txt
+build-*.log
+README.md
+.gitignore

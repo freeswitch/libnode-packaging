@@ -1,0 +1,8 @@
+# This repository targets Windows. Keep CRLF line endings on checkout.
+* text=auto eol=crlf
+
+# Anything binary that might land here stays untouched.
+*.zip   binary
+*.dll   binary
+*.lib   binary
+*.pdb   binary

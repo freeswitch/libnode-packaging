@@ -1,0 +1,12 @@
+# Build outputs
+/artifacts/
+*.zip
+SHA256SUMS.txt
+build-*.log
+
+# Node.js source checkout (when building natively in-tree)
+/node/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
